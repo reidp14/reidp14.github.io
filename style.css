@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+    background: #f5f7fa;
+    color: #202833;
+}
+
+header {
+    padding: 40px 0;
+    border-bottom: 2px solid #ddd;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    margin-right: 20px;
+    color: #1769aa;
+    text-decoration: none;
+}
+
+section {
+    padding: 25px 0;
+}
+
+article {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
